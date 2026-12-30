@@ -6,7 +6,8 @@ export type MapZoneId =
   | 'dashboard'
   | 'survey'
   | 'transformer-inventory'
-  | 'gis';
+  | 'gis'
+  | 'transformer-3d';
 
 export interface MapZone {
   id: MapZoneId;
@@ -27,7 +28,8 @@ export interface MapZone {
     | 'dashboard'
     | 'survey'
     | 'inventory'
-    | 'gis';
+    | 'gis'
+    | '3d';
 }
 
 export interface WorkLink {
@@ -52,6 +54,7 @@ export const VALID_ZONE_IDS: MapZoneId[] = [
   'survey',
   'transformer-inventory',
   'gis',
+  'transformer-3d',
 ];
 
 export const MAP_BACKDROP_IMAGE =
@@ -92,8 +95,8 @@ export const MAP_ZONES: MapZone[] = [
     subtitle: 'แบบฟอร์ม รายงาน คู่มือ และแฟ้มเอกสารงานหม้อแปลง',
     description:
       'คลังรวมลิ้งค์เอกสารงานหม้อแปลง หนังสือเวียน แบบฟอร์มปฏิบัติงาน รายงานประจำเดือน และเอกสารมาตรฐาน กฟภ.',
-    x: 49,
-    y: 70,
+    x: 41.5,
+    y: 73.5,
     accentHex: '#741B7E',
     iconName: 'docs',
   },
@@ -161,6 +164,19 @@ export const MAP_ZONES: MapZone[] = [
     y: 33,
     accentHex: '#0891B2',
     iconName: 'gis',
+  },
+  {
+    id: 'transformer-3d',
+    code: '09',
+    name: 'หม้อแปลง 3D',
+    shortLabel: 'หม้อแปลง 3D',
+    subtitle: 'แบบจำลองหม้อแปลงไฟฟ้า 3 มิติ และโครงสร้างอุปกรณ์',
+    description:
+      'ศูนย์รวมลิ้งค์แบบจำลองหม้อแปลง 3 มิติ (3D Model) สำหรับศึกษารายละเอียดโครงสร้าง การติดตั้ง และประกอบงานอบรม กฟภ.สาขาฝาง',
+    x: 56.5,
+    y: 63.5,
+    accentHex: '#E11D48',
+    iconName: '3d',
   },
 ];
 

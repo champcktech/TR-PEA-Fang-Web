@@ -265,7 +265,10 @@ export function CartoonMiniMap({
                     style={
                       isSelected
                         ? undefined
-                        : { animationDelay: `${(index * 0.6).toFixed(1)}s` }
+                        : {
+                            animationDuration: `${(MAP_ZONES.length * 0.8).toFixed(1)}s`,
+                            animationDelay: `${(index * 0.8).toFixed(1)}s`,
+                          }
                     }
                   >
                     {isSelected && (

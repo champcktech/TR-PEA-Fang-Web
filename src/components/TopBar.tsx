@@ -40,7 +40,7 @@ export function TopBar({
 
         <nav
           aria-label="เลือกสถานีบนแผนที่"
-          className="hidden lg:flex items-center gap-3 xl:gap-4 text-xs xl:text-sm font-medium text-slate-600"
+          className="hidden xl:flex items-center gap-3 2xl:gap-4 text-xs 2xl:text-sm font-medium text-slate-600"
         >
           {MAP_ZONES.map((zone) => {
             const isActive = zone.id === activeZoneId;

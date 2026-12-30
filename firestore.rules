@@ -55,7 +55,8 @@ service cloud.firestore {
         'dashboard',
         'survey',
         'transformer-inventory',
-        'gis'
+        'gis',
+        'transformer-3d'
       ];
     }
 

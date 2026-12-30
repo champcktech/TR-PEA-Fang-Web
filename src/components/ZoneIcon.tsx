@@ -1,4 +1,5 @@
 import {
+  Box,
   Boxes,
   FileText,
   LayoutDashboard,
@@ -33,5 +34,7 @@ export function ZoneIcon({ name, className = 'w-4 h-4' }: ZoneIconProps) {
       return <Boxes className={className} />;
     case 'gis':
       return <RadioTower className={className} />;
+    case '3d':
+      return <Box className={className} />;
   }
 }

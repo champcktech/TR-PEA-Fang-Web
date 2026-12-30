@@ -2,7 +2,7 @@
   "entities": {
     "WorkLink": {
       "title": "WorkLink",
-      "description": "A work link item assigned to one of the 8 PEA Fang Mini-Map stations",
+      "description": "A work link item assigned to one of the 9 PEA Fang Mini-Map stations",
       "type": "object",
       "properties": {
         "zoneId": {
@@ -15,7 +15,8 @@
             "dashboard",
             "survey",
             "transformer-inventory",
-            "gis"
+            "gis",
+            "transformer-3d"
           ],
           "maxLength": 40,
           "description": "Station ID on the 2D Mini-Map"
